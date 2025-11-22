@@ -1,0 +1,17 @@
+[
+    {
+        "id": "Sonda1-Rack01",
+        "type": "temp",
+        "value": 25.5
+    },
+    {
+        "id": "Sonda1-Rack01",
+        "type": "humidity",
+        "value": 45.1
+    },
+    {
+        "id": "Sonda2-Lab",
+        "type": "noise",
+        "value": 60.3
+    }
+]
